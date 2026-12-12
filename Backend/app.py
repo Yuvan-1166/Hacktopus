@@ -375,10 +375,9 @@ Interview Date & Time: {interview_datetime}
 
 Please reply to confirm your availability.
 
-Best regards,
-Chennai Institute of Technology
-"""
-        msg.attach(MIMEText(body, "plain"))
+@app.get("/")
+def read_root():
+    return {"Hii": "welcome"}
 
         server = smtplib.SMTP(SMTP_SERVER, SMTP_PORT)
         server.starttls()
